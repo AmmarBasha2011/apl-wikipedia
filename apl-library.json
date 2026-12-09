@@ -1,20 +1,20 @@
 {
-  "name": "wikipedia",
-  "package": "wikipedia",
-  "version": "1.0.0",
-  "title": "مكتبة wikipedia — مكتبة wikipedia للغة APL للغة APL",
-  "description": "مكتبة wikipedia للغة APL. كلمات عربية للغة APL تلف حزمة wikipedia.",
-  "entry": "wikipedia_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wikipedia"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wikipedia"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wikipedia"
+ "name": "wikipedia",
+ "package": "wikipedia",
+ "version": "1.0.0",
+ "title": "مكتبة wikipedia للغة APL",
+ "description": "مكتبة wikipedia للغة APL. كلمات عربية للغة APL تلف حزمة wikipedia.",
+ "entry": "wikipedia_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wikipedia"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wikipedia"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wikipedia"
 }
