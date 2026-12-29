@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة wikipedia للغة APL
 
 مكتبة wikipedia للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wikipedia`.
